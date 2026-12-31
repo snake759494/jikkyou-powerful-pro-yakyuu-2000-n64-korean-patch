@@ -1,0 +1,64 @@
+#pal=g
+109|백 빈 번호|bg=0 core=72+70+71 out=73 also=74 ol=73 ring=1 grad f=g9 a=l
+110|청 사용 중|bg=0 core=56+54+55 out=57 also=58 ol=57 ring=1 grad f=g9 a=l
+111|적 영구결번|bg=0 core=88+86+87 out=89 also=90 ol=89 ring=1 grad f=g9 a=l
+129|선발|a=m
+130|선발중계|a=m
+131|중계|a=m
+132|릴리프|a=m
+137@1,1,47,15|완투|bg=fill allow=145-149 core=158 out=159 also=150+151+152+153+154+155+156+157 ol=159 ring=1 sh=2,2,157;1,2,157;2,1,157 flat f=g11 a=m
+138@1,1,47,15|승리투수|bg=fill allow=161-165 core=174 out=175 also=166+167+168+169+170+171+172+173 ol=175 ring=1 sh=2,2,173;1,2,173;2,1,173 flat f=g11 a=m
+139@1,1,47,15|컨디션|bg=fill allow=1-5 core=14 out=15 also=6+7+8+9+10+11+12+13 ol=15 ring=1 sh=2,2,13;1,2,13;2,1,13 flat f=g11 a=m
+140@1,1,47,15|100구|bg=fill allow=17-21 core=30 out=31 also=22+23+24+25+26+27+28+29 ol=31 ring=1 sh=2,2,29;1,2,29;2,1,29 flat f=g11 a=m
+141@1,1,47,15|체력|bg=fill allow=33-37 core=46 out=47 also=38+39+40+41+42+43+44+45 ol=47 ring=1 sh=2,2,45;1,2,45;2,1,45 flat f=g11 a=m
+142@1,1,47,15|맡김|bg=fill allow=49-53 core=62 out=63 also=54+55+56+57+58+59+60+61 ol=63 ring=1 sh=2,2,61;1,2,61;2,1,61 flat f=g11 a=m
+143@1,1,47,15|리드 시|bg=fill allow=65-69 core=78 out=79 also=70+71+72+73+74+75+76+77 ol=79 ring=1 sh=2,2,77;1,2,77;2,1,77 flat f=g11 a=m
+144@1,1,47,15|접전리드|bg=fill allow=81-85 core=94 out=95 also=86+87+88+89+90+91+92+93 ol=95 ring=1 sh=2,2,93;1,2,93;2,1,93 flat f=g11 a=m
+145@1,1,47,15|뒤져도|bg=fill allow=97-101 core=110 out=111 also=102+103+104+105+106+107+108+109 ol=111 ring=1 sh=2,2,109;1,2,109;2,1,109 flat f=g11 a=m
+146@1,1,47,15|세이브|bg=fill allow=113-117 core=126 out=127 also=118+119+120+121+122+123+124+125 ol=127 ring=1 sh=2,2,125;1,2,125;2,1,125 flat f=g11 a=m
+147@1,1,47,15|9회만|bg=fill allow=129-133 core=142 out=143 also=134+135+136+137+138+139+140+141 ol=143 ring=1 sh=2,2,141;1,2,141;2,1,141 flat f=g11 a=m
+148@1,1,47,15|패전처리|bg=fill allow=177-181 core=190 out=191 also=182+183+184+185+186+187+188+189 ol=191 ring=1 sh=2,2,189;1,2,189;2,1,189 flat f=g11 a=m
+33@11,7,40,18|투수|bg=fill allow=210-221 core=37 out=39 also=47+42+40 ol=39 flat f=g9 a=m
+33@11,17,38,28|편집|bg=fill allow=210-221 core=37 out=42 also=47+40+39 ol=42 flat f=g9 a=m
+34@11,7,40,18|야수|bg=fill allow=242-253 core=21 out=18 also=19+24+20+17 ol=18 flat f=g9 a=m
+34@11,17,38,28|편집|bg=fill allow=242-253 core=21 out=20 also=24+18+19 ol=20 flat f=g9 a=m
+35@11,7,40,18|오더|bg=fill allow=226-237 core=53 out=51 also=61+50 ol=51 flat f=g9 a=m
+35@11,17,38,28|설정|bg=fill allow=226-237 core=53 out=50 also=61+63 ol=50 flat f=g9 a=m
+96@11,7,40,18|등번호|bg=fill allow=146-157 core=133 out=130 also=131+136 ol=130 flat f=g9 a=m
+96@11,17,38,28|편집|bg=fill allow=146-157 core=133 out=132 also=136+131 ol=132 flat f=g9 a=m
+97@11,7,40,18|기용법|bg=fill allow=162-173 core=101 out=110 also=111+106 ol=110 flat f=g9 a=m
+97@11,17,38,28|편집|bg=fill allow=162-173 core=101 out=106 also=111+104+110 ol=106 flat f=g9 a=m
+98@11,7,37,18|팀|bg=fill core=117 out=115 also=114+116+113 ol=115 flat f=g9 a=m
+98@11,17,35,28|방침|bg=fill core=117 out=114 also=127+116+115 ol=114 flat f=g9 a=m
+36@11,12,54,41||erase bg=fill allow=193-201 core=73+74+75+76+77+78+79 out=72 also=71
+36@12,12,46,41|저장|bg=fill allow=193-201 core=73+74+75+76+77+78+79 out=72 also=71 ol=72 f=nh16 a=l
+124@10,8,60,28|취소|bg=fill core=152+153+154+155+156 out=159 also=157+158 ol=159 f=nh19 a=m sp=5
+61@3,5,117,58|이 어레인지 팀의/기본 오더를/설정해 주세요|bg=2 core=1 out=15 also=9+13+14 ol=15 sh=2,2,9;1,2,9;2,1,9 flat f=g11 a=m
+157@3,5,117,58|이 선발 선수의/타순을 A버튼으로/고정할 수 있습니다|bg=2 core=1 out=15 also=9+13+14 ol=15 sh=2,2,9;1,2,9;2,1,9 flat f=g11 a=m
+101@4,4,117,42|등번호를 변경할/선수를 골라 주세요|bg=193 core=194 out=195 also=196+197+198+203+204 ol=195 flat f=g11 a=m
+106@4,4,100,42|이 선수의 등번호를/설정해 주세요|bg=193 core=194 out=195 also=196+197+198+203+204 ol=195 flat f=g11 a=m
+107@13,0,77,15|번호 색 설명|bg=fill core=65 out=68 also=69+70+66+67+77 ol=68,77 flat f=g11 a=m
+123@13,0,77,15|팀 등번호 목록|bg=fill core=65 out=68 also=69+70+66+67+77 ol=68,77 flat f=g9 a=m
+112@0,3,22,27|현재/번호|bg=0 core=207 out=195 also=194+196+197+198+205+206+203+204 ol=195 flat f=g9 a=m
+125@0,0,28,27|새/번호|bg=0 core=204 out=195 also=194+196+197+198+203 ol=195 flat f=g9 a=m
+152@0,0,102,32|투수진의 기용법을/정해 주세요|bg=0 core=49+55+56+57+58+59+60 out=53 also=51+52+54 ol=53 f=g9 a=m
+174@0,0,88,32|야수의 기용법을/정해 주세요|bg=0 core=145+151+152+153+154+155+156 out=149 also=147+148 ol=149 f=g9 a=m
+160|타순/고정|bg=0 core=65 out=68 also=69+70+66+67+77 ol=68,77 flat f=g7 a=m
+165@1,6,21,36|대타/요원|bg=29 core=17 out=18 also=26+22+20+24+17+19+21+18+28 ol=18 flat f=g9 a=m
+165@25,6,45,36|대주/요원|bg=29 core=19 out=20 also=26+22+20+24+17+19+21+18+28 ol=20 flat f=g9 a=m
+165@49,6,69,36|수비/요원|bg=29 core=21 out=22 also=26+22+20+24+17+19+21+18+28 ol=22 flat f=g9 a=m
+165@73,6,93,36|도중/교체|bg=29 core=23 out=24 also=26+22+20+24+17+19+21+18+28 ol=24 flat f=g9 a=m
+179@0,0,120,32|팀 방침|bg=fill core=3+4+5+6+7 out=2 also=1+8+9+13+14+15 ol=2 sh=2,2,15;3,2,15;2,1,15;3,3,15;2,3,15;1,2,15 f=nh27 a=m
+180@4,0,82,15|오더 경향|bg=fill core=27+28+29+30+31 out=18 also=19+17 ol=18 f=nh14 a=m
+181@4,0,82,15|대타 기용|bg=fill core=43+44+45+46+47 out=34 also=35+33 ol=34 f=nh14 a=m
+182@4,0,82,15|대주자 기용|bg=fill core=43+44+45+46+47 out=34 also=35+33 ol=34 f=nh14 a=m
+183@4,0,82,15|수비 강화|bg=fill core=43+44+45+46+47 out=34 also=35+33 ol=34 f=nh14 a=m
+184@4,0,82,15|도루|bg=fill core=43+44+45+46+47 out=34 also=35+33 ol=34 f=nh14 a=m
+185@4,0,82,15|희생번트|bg=fill core=59+60+61+62+63 out=50 also=51+49 ol=50 f=nh14 a=m
+186@4,0,82,15|기습번트|bg=fill core=59+60+61+62+63 out=50 also=51+49 ol=50 f=nh14 a=m
+187@4,0,82,15|스퀴즈|bg=fill core=59+60+61+62+63 out=50 also=51+49 ol=50 f=nh14 a=m
+188|타격력 중시|bg=0 core=68+69+70+71 out=66 also=65+67 ol=66 f=nh14 a=r
+189|수비력 중시|bg=0 core=83+84+85+86+87 out=82 also=81 ol=82 f=nh14 a=r
+192|보통|bg=0 core=115+116+117+118+119 out=114 also=113 ol=114 f=nh14 a=r
+193|적음|bg=0 core=131+132+133+134+135 out=130 also=129 ol=130 f=nh14 a=r
+196|많음|bg=0 core=99+100+101+102+103 out=98 also=97 ol=98 f=nh14 a=r

@@ -1,0 +1,2 @@
+#pal=g
+61@3,3,24,14|낫아웃|bg=row core=33 out=34 ol=34 f=g7 a=m

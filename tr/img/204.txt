@@ -1,0 +1,9 @@
+#pal=g
+0@0,130,51,142|파워프로|bg=2 core=21 also=20 ring=0 flat f=nh13 a=m
+0@107,6,132,12||bg=1 core=4 also=5+6 erase
+0@103,12,143,20||bg=1 core=4 also=5+6 erase
+0@100,20,149,30||bg=1 core=4 also=5+6 erase
+0@99,30,152,40||bg=1 core=4 also=5+6 erase
+0@110,40,152,47||bg=1 core=4 also=5+6 erase
+0@120,47,148,51||bg=1 core=4 also=5+6 erase
+0@104,12,150,44|야구/하자!|on bg=1 core=4 also=5+6 ring=0 flat f=nh16 a=m

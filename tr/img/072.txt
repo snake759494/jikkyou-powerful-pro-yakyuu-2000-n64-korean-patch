@@ -1,0 +1,64 @@
+#pal=g
+#style d: bg=0 core=246+247+241 out=243 also=250 ol=243 sh=2,1,250;2,2,250;1,2,250;2,0,250;0,2,250 grad f=g11 a=m
+1@6,0,19,15|년|@d f=g9
+1@18,0,30,15|차|@d f=g9
+1@0,15,14,30|월|@d
+1@25,15,39,30|주|@d
+16@10,3,43,14|고장률|bg=fill core=7 also=5+6 flat f=g9 a=m
+19@17,7,30,19|근|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+19@33,7,46,19|민|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+19@49,7,62,19|기|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+19@65,7,78,19|정|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+21@17,7,30,19|근|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+21@33,7,46,19|민|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+21@49,7,62,19|타|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+21@65,7,78,19|투|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+21@81,7,94,19|변|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+21@97,7,110,19|정|bg=0 core=247 out=243 ol=243 flat f=g9 a=m
+138@22,18,36,68|잡/무/계|bg=53 core=55 flat f=g11 a=m
+139@22,18,36,68|달/리/기/계|bg=53 core=55 flat f=g9 a=m
+140@22,18,36,68|근/력/계|bg=53 core=55 flat f=g11 a=m
+141@22,18,36,68|구/속/계|bg=53 core=55 flat f=g11 a=m
+142@22,18,36,68|타/격/계|bg=53 core=55 flat f=g11 a=m
+143@22,18,36,68|제/구/력/계|bg=53 core=55 flat f=g9 a=m
+144@22,18,36,68|수/비/계|bg=53 core=55 flat f=g11 a=m
+145@22,18,36,68|대/시/계|bg=53 core=55 flat f=g11 a=m
+146@22,18,36,68|변/화/구/계|bg=53 core=55 flat f=g9 a=m
+147@22,18,36,68|스/트/레/칭/계|bg=53 core=55 flat f=g9 a=m
+148@22,18,36,68|멘/탈/계|bg=53 core=55 flat f=g11 a=m
+180@4,4,42,19|시스템|bg=125 core=120+121+122+123 out=114 also=115+126 ol=114 grad f=g11 a=m
+216@5,4,28,14|변화|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+224@4,3,28,15|슬라|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+225@4,3,28,15|슬라|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+226@4,3,28,15|H슬|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+227@4,3,28,15|H슬|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+228@4,3,28,15|커브|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+229@4,3,28,15|커브|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+230@4,3,28,15|슬커|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+231@4,3,28,15|슬커|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+232@4,3,28,15|포크|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+234@4,3,28,15|V슬|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+235@4,3,28,15|너클|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+236@4,3,28,15|팜볼|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+237@4,3,28,15|체인|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+238@4,3,28,15|싱커|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+239@4,3,28,15|스크|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+240@4,3,28,15|슈트|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+241@4,3,28,15|슈트|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+242@4,3,28,15|드롭|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+261@4,3,28,15|S슬|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+262@4,3,28,15|S슬|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+263@4,3,28,15|H싱|bg=fill core=241 out=242 ol=242 flat f=g9 a=m
+244@15,4,27,28|요/코|bg=fill core=1 out=2 ol=2 flat f=g9 a=r
+245@15,4,27,28|주/니|bg=fill core=17 out=18 ol=18 flat f=g9 a=r
+246@15,4,27,28|요/미|bg=fill core=33 out=34 ol=34 flat f=g9 a=r
+247@15,4,27,28|야/쿠|bg=fill core=49 out=50 ol=50 flat f=g9 a=r
+248@15,4,27,28|히/로|bg=fill core=65 out=66 ol=66 flat f=g9 a=r
+249@15,4,27,28|한/신|bg=fill core=81 out=82 ol=82 flat f=g9 a=r
+250@15,4,27,28|세/이|bg=fill core=97 out=98 ol=98 flat f=g9 a=r
+251@15,4,27,28|닛/폰|bg=fill core=113 out=114 ol=114 flat f=g9 a=r
+252@15,4,27,28|오/릭|bg=fill core=129 out=130 ol=130 flat f=g9 a=r
+253@15,4,27,28|다/이|bg=fill core=145 out=146 ol=146 flat f=g9 a=r
+254@15,4,27,28|긴/테|bg=fill core=161 out=162 ol=162 flat f=g9 a=r
+255@15,4,27,28|롯/데|bg=fill core=177 out=178 ol=178 flat f=g9 a=r
+180@41,5,44,19||bg=125 on

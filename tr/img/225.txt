@@ -1,0 +1,4 @@
+#pal=g
+94|드롭|bg=0 core=1 out=15 also=14+5 ol=15 sh=1,1,14 flat f=g11 a=m
+122|S/슬라이더|bg=0 core=1 out=15 also=14 ol=15 flat f=g7 a=m
+124|H/싱커|bg=0 core=1 out=15 also=14 ol=15 flat f=g7 a=m

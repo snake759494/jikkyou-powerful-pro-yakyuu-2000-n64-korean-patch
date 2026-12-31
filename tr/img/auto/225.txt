@@ -1,0 +1,65 @@
+0@2,28,32,39|콘택트|f=g9 bg=pat16 core=1 out=12 ol=12 also=7 a=l
+0@2,40,32,51|파워|f=g9 bg=pat16 core=1 out=12 ol=12 also=7 a=l sp=-1
+0@2,52,32,63|주력|f=g9 bg=pat16 core=1 out=12 ol=12 also=7 a=l sp=-1
+0@2,64,32,75|어깨|f=g9 bg=pat16 core=1 out=12 ol=12 also=7 a=l sp=-1
+0@2,76,32,87|수비|f=g9 bg=pat16 core=1 out=12 ol=12 also=7 a=l sp=-1
+0@34,38,60,49|타율|f=g9 bg=pat16 core=2 out=12 ol=12 also=7 a=l
+0@34,50,62,61|홈런|f=g9 bg=pat16 core=2 out=12 ol=12 also=7 a=l
+0@34,62,60,73|타점|f=g9 bg=pat16 core=2 out=12 ol=12 also=7 a=l
+0@34,76,50,87|수|f=g9 bg=pat16 core=2 out=12 ol=12 also=7 a=l
+0@74,50,86,61|개|f=g9 bg=pat16 core=2 out=12 ol=12 also=7 a=l
+0@74,62,86,73|점|f=g9 bg=pat16 core=2 out=12 ol=12 also=7 a=l
+8|투|f=g9
+9|포|f=g9
+10|1|f=g9
+11|2|f=g9
+12|3|f=g9
+13|유|f=g9
+14|외|f=g9
+15|포|f=g9
+16|1|f=g9
+17|2|f=g9
+18|3|f=g9
+19|유|f=g9
+20|외|f=g9
+21|우투 우타|f=g9
+22|우투 좌타|f=g9
+23|우투 양타|f=g9
+24|좌투 우타|f=g9
+25|좌투 좌타|f=g9
+26|좌투 양타|f=g9
+27@51,3,64,14|방|f=g9 bg=pat16 core=8 out=12 ol=12 also=7+14+15
+27@2,81,33,92|컨트롤|f=g9 bg=pat16 core=8 out=12 ol=12 also=7+14+15 a=l
+27@47,81,88,92|스태미나|f=g9 bg=pat16 core=8 out=12 ol=12 also=7+14+15 a=l
+64|우오버스로|f=g9 a=l
+65|좌오버스로|f=g9 a=l
+66|우언더스로|f=g9 a=l
+67|좌언더스로|f=g9 a=l
+68|우사이드|f=g9 a=l
+69|좌사이드|f=g9 a=l
+70|우스리쿼터|f=g9 a=l
+71|좌스리쿼터|f=g9 a=l
+72|우 토네이도|f=g9 a=l
+73|좌 토네이도|f=g9 a=l
+74|슬라이더|f=g7 sp=-1 core=1 dy=-1
+75|H슬라이더|f=g7 sp=-1 core=1 dy=-1
+76|커브|f=g7 sp=-1 core=1 dy=-1 a=l
+77|슬로커브|f=g7 sp=-1 core=1 dy=2
+78|스크루|f=g7 sp=-1 core=1 dy=-1 a=l
+79|싱커|f=g7 sp=-1 core=1 dy=-1 a=r
+80|슈트|f=g7 sp=-1 core=1 dy=-1 a=r
+81|슬라이더|f=g7 sp=-1 core=1 dy=-1
+82|H슬라이더|f=g7 sp=-1 core=1 dy=-1
+83|커브|f=g7 sp=-1 core=1 dy=-1 a=r
+84|슬로커브|f=g7 sp=-1 core=1 dy=2
+85|스크루|f=g7 sp=-1 core=1 dy=-1 a=l
+86|싱커|f=g7 sp=-1 core=1 dy=-1 a=r
+87|슈트|f=g7 sp=-1 core=1 dy=-1 a=r
+88|포크|f=g7 sp=-1 core=1 dy=-1 a=r
+89|팜볼|f=g7 sp=-1 core=1 dy=-1
+90|체인지업|f=g7 sp=-1 core=1 dy=-1
+91|V슬라이더|f=g7 sp=-1 core=1 dy=-1
+92|너클볼|f=g7 sp=-1 core=1 dy=-1
+109|우|f=g9
+110|좌|f=g9
+111|양|f=g9

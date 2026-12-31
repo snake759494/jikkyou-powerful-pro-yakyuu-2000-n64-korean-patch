@@ -1,0 +1,25 @@
+#pal=g
+43|파|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+44|민|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+45|이|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+46|도|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+47|별|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+48|나|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+49|독|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+50|정|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+51|드|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+52|대|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+53|N|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+54|극|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+55|구|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+56|아|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+57|수|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+58|쿠|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+59|일|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+60|인|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+61|싱|bg=0 core=17 out=18 ol=18 flat f=g11 a=m
+4@87,8,88,18||on bg=6 add
+5@87,8,88,18||on bg=6 add
+10@87,8,88,18||on bg=6 add
+11@87,8,88,18||on bg=6 add
+12@87,8,88,18||on bg=6 add

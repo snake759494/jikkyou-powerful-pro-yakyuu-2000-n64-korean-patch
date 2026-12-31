@@ -1,0 +1,35 @@
+#pal=g
+0@0,0,160,16|드라페넌트 시즌 종료 후에|bg=0 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+0@0,16,160,32|저장한 팀은 고를 수 없습니다.|bg=0 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+1@50,47,120,63|이 팀은|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+1@82,63,160,79|(으)로 시작.|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+2@50,51,120,67|이 팀은|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+2@82,67,160,83|(으)로 시작.|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+2@8,134,60,151|난이도|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+2@78,134,120,151|순위|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g11 a=l
+3|ROM 팀|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+4|어레인지 팀|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+5|전력 보충함|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+6|전력 보충 안 함|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+7|어레인지함|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+8|어레인지 안 함|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+10|강함|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+11|보통|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+12|약함|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+13|푸우~|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+15|우승|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+16|2위|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+17|3위|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+18|4위|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+19|5위|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+20|6위|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g11 a=m
+2@8,91,96,107|드라페넌 시즌 중|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g9 a=l
+2@8,111,104,127|드라페넌 시즌 후|bg=pat5 core=1 out=4 also=14+15 ol=4 sh=1,2,15;2,1,15;2,2,15 flat f=g9 a=l
+9|파워풀|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g9 a=m
+14|일본제일|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g7 a=m
+21|COM 사용|bg=0 core=1 out=3 also=4+12+13+14+15 ol=3 sh=1,2,12;2,1,12;2,2,12 flat f=g9 a=m
+22@8,8,90,26|이 팀을|bg=pat5 core=33 out=35 also=34+36+45+46 ol=35 flat f=g11 a=m
+22@8,28,90,46|어레인지 팀으로|bg=pat5 core=33 out=35 also=34+36+45+46 ol=35 flat f=g11 a=m
+22@8,48,90,66|저장할까요?|bg=pat5 core=33 out=35 also=34+36+45+46 ol=35 flat f=g11 a=m
+22@8,76,90,94|예|bg=pat5 core=33 out=35 also=34+36+45+46 ol=35 flat f=g11 a=m
+22@8,100,90,118|아니요|bg=pat5 core=33 out=35 also=34+36+45+46 ol=35 flat f=g11 a=m

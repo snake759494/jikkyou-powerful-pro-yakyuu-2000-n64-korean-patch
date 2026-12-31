@@ -1,0 +1,41 @@
+#pal=g
+57@115,6,144,24|구속| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+57@146,6,172,24|제구| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+57@174,6,200,24|체력| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+57@62,22,100,38|등번호| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+60@115,6,144,24|구속| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+60@146,6,172,24|제구| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+60@174,6,200,24|체력| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+60@62,22,100,38|등번호| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+58@114,6,137,24|콘택| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+58@139,6,168,24|파워| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+58@170,6,192,24|주력| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+58@194,6,216,24|어깨| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+58@218,6,240,24|수비| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+58@243,6,279,24|수비위치| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g7 a=m
+58@62,22,100,38|등번호| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+61@114,6,137,24|콘택| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+61@139,6,168,24|파워| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+61@170,6,192,24|주력| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+61@194,6,216,24|어깨| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+61@218,6,240,24|수비| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+61@243,6,279,24|수비위치| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g7 a=m
+61@62,22,100,38|등번호| bg=pat5 core=17 out=30 also=25+26+27+28 ol=30 flat f=g9 a=m
+51@4,4,28,19|전체|f=g9 bg=pat5 core=17 out=30 also=19+21+31+25 ol=30 flat a=m
+52@4,4,28,19|투수|f=g9 bg=pat5 core=33 out=46 also=35+37+47+41 ol=46 flat a=m
+53@4,4,28,19|야수|f=g9 bg=pat5 core=49 out=62 also=51+53+63+57 ol=62 flat a=m
+54@4,4,28,19|포수|f=g9 bg=pat5 core=65 out=78 also=67+69+79+73 ol=78 flat a=m
+55@4,4,28,19|내야|f=g9 bg=pat5 core=81 out=94 also=83+85+95+89 ol=94 flat a=m
+56@4,4,28,19|외야|f=g9 bg=pat5 core=97 out=110 also=99+101+111+105 ol=110 flat a=m
+62@12,2,31,14|결정|bg=pat5 core=113 out=114 also=115+118+119 ol=114 flat f=g9 a=m
+62@12,16,31,29|종료|bg=pat5 core=113 out=114 also=115+118+119 ol=114 flat f=g9 a=m
+63@2,2,62,30|능력 설명/보기|bg=pat5 core=143 out=130 also=133+136 ol=130 sh=2,2,133;1,2,133;2,1,133 flat f=g11 a=m
+64@2,2,62,30|이 선수의/패스워드|bg=pat5 core=143 out=130 also=133+136 ol=130 sh=2,2,133;1,2,133;2,1,133 flat f=g11 a=m
+65@2,2,62,30|이 선수를/지우기|bg=pat5 core=143 out=130 also=133+136 ol=130 sh=2,2,133;1,2,133;2,1,133 flat f=g11 a=m
+66@2,2,62,30|선수 선택/으로|bg=pat5 core=143 out=130 also=133+136 ol=130 sh=2,2,133;1,2,133;2,1,133 flat f=g11 a=m
+67@3,2,29,14|뒤로|bg=165 core=161 out=162 also=163 ol=162 flat f=g9 a=m
+68@10,10,262,27|이 선수의 데이터를 지워도 됩니까?|bg=183 core=177 also=178+179+180+181+182 ring=0 flat f=nb14 a=m
+68@60,28,120,44|예|bg=183 core=177 also=178+179+180+181+182 ring=0 flat f=nb14 a=m
+68@140,28,205,44|아니요|bg=183 core=177 also=178+179+180+181+182 ring=0 flat f=nb14 a=m
+103@0,3,18,15|방|bg=0 core=17 out=30 also=26 ol=30 flat f=g9 a=c
+104@8,3,26,15|홈|bg=0 core=17 out=30 also=26 ol=30 flat f=g9 a=c

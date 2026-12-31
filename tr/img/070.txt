@@ -1,0 +1,7 @@
+#pal=g
+0@10,3,42,20|실적|bg=pat5 core=255 out=242 also=241+254 ol=242,241 flat f=g11 a=m
+0@13,46,60,62|총자산|bg=225 core=231 out=227 ol=227 flat f=nh13 sp=3 a=m
+1-11@13,10,59,25|총자산|bg=225 core=231 out=227 ol=227 flat f=nh13 sp=3 a=m
+17|상승 중|bg=0 core=133+134+135 out=131 also=137 ol=131 grad f=g11 a=m
+18|정체|bg=0 core=149+150+151 out=147 also=153 ol=147 grad f=g11 a=m sp=6
+19|하강 중|bg=0 core=165+166+167 out=163 also=169 ol=163 grad f=g11 a=m

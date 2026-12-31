@@ -1,0 +1,2 @@
+#pal=g
+2@69,14,120,36|파워스포|bg=near core=101 out=102 also=119+107 ol=102 flat f=nh12 a=m sk=0.12

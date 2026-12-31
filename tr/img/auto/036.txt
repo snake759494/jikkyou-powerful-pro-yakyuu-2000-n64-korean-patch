@@ -1,0 +1,11 @@
+15|야쿠르트 스왈로스|core=241 ol=242 ring=1
+16|히로시마 도요 카프|core=241 ol=242 ring=1
+17|요미우리 자이언츠|core=241 ol=242 ring=1
+18|요코하마 베이스타스|core=241 ol=242 ring=1
+19|주니치 드래곤스|core=241 ol=242 ring=1
+20|한신 타이거스|f=g11c core=241 ol=242 ring=1
+21|오릭스 블루웨이브|core=241 ol=242 ring=1
+22|지바 롯데 마린스|core=241 ol=242 ring=1
+23|세이부 라이온스|core=241 ol=242 ring=1
+24|닛폰햄 파이터스|core=241 ol=242 ring=1
+25|후쿠오카 다이에 호크스|f=g11c core=241 ol=242 ring=1

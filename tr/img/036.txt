@@ -1,0 +1,7 @@
+#pal=g
+14@0,16,96,47|어레인지 팀이/없습니다|bg=sym allow=0+233+234 core=225 out=236 also=230+235 ol=236 flat f=g11 a=m
+26|긴테쓰 버펄로스|bg=0 core=241 out=242 ol=242 flat f=g11 a=m
+27|올 센트럴|bg=0 core=241 out=242 ol=242 flat f=g11 a=m
+28|올 퍼시픽|bg=0 core=241 out=242 ol=242 flat f=g11 a=m
+14@0,31,24,47||bg=0 core=225 out=236 also=230+235+233+234+229 erase
+14@72,31,96,47||bg=0 core=225 out=236 also=230+235+233+234+229 erase

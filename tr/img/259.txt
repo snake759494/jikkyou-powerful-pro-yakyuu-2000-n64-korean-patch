@@ -1,0 +1,174 @@
+# pal=g
+140@1,1,35,14|찬스|base=135,0 core=1 out=12 ol=12 a=m flat
+141@1,1,35,14|찬스|base=136,0 core=1 out=12 ol=12 a=m flat
+142@1,1,35,14|좌투수|base=135,0 core=1 out=12 ol=12 a=m flat
+143@1,1,35,14|좌투수|base=136,0 core=1 out=12 ol=12 a=m flat
+144@3,1,35,14|역경|base=135,-2 core=1 out=12 ol=12 a=m flat
+148@1,1,35,14|포수|base=135,0 core=1 out=12 ol=12 a=m flat
+149@1,1,35,14|포수|base=135,0 core=1 out=12 ol=12 a=m flat
+152@1,1,34,14|번트|base=135,0 core=1 out=12 ol=12 a=m flat
+153@1,1,34,14|번트|base=136,0 core=1 out=12 ol=12 a=m flat
+156@1,1,33,14|도루|base=135,0 core=1 out=12 ol=12 a=m flat
+157@1,1,33,14|도루|base=136,0 core=1 out=12 ol=12 a=m flat
+158@1,1,35,14|내야안타|base=135,0 core=1 out=12 ol=12 a=m flat f=g7
+159@1,1,34,14|송구|base=135,0 core=1 out=12 ol=12 a=m flat
+160@1,1,34,14|송구|base=136,0 core=1 out=12 ol=12 a=m flat
+161@1,1,35,14|블로킹|base=135,0 core=1 out=12 ol=12 a=m flat
+163@3,1,35,14|분위기|base=135,-2 core=1 out=12 ol=12 a=m flat
+164@3,1,35,14|분위기|base=136,-2 core=1 out=12 ol=12 a=m flat
+170@3,1,35,14|4번|base=135,-2 core=1 out=12 ol=12 a=m flat
+171@3,1,35,14|4번|base=136,-2 core=1 out=12 ol=12 a=m flat
+173@1,1,34,14|초구|base=135,0 core=1 out=12 ol=12 a=m flat
+175@1,1,34,14|위기|base=135,0 core=1 out=12 ol=12 a=m flat
+176@1,1,34,14|위기|base=136,0 core=1 out=12 ol=12 a=m flat
+177@3,1,36,14|직전|base=136,-2 core=1 out=12 ol=12 a=m flat
+178@1,1,35,14|주자|base=136,0 core=1 out=12 ol=12 a=m flat
+179@1,1,35,14|릴리스|base=135,0 core=1 out=12 ol=12 a=m flat
+183@2,1,35,14|회복|base=135,-1 core=1 out=12 ol=12 a=m flat
+184@2,1,35,14|회복|base=136,-1 core=1 out=12 ol=12 a=m flat
+186@1,1,35,14|타구반응|base=135,0 core=1 out=12 ol=12 a=m flat
+190@1,1,35,14|좌타자|base=135,0 core=1 out=12 ol=12 a=m flat
+191@1,1,35,14|좌타자|base=136,0 core=1 out=12 ol=12 a=m flat
+192@1,1,34,14|견제|base=135,0 core=1 out=12 ol=12 a=m flat
+193@1,1,35,14|센스|base=138,0 core=1 out=12 ol=12 a=m flat
+194@1,1,35,14|센스|base=139,0 core=1 out=12 ol=12 a=m flat
+227@1,1,33,14|주루|base=135,0 core=1 out=12 ol=12 a=m flat
+228@1,1,33,14|주루|base=136,0 core=1 out=12 ol=12 a=m flat
+235@1,1,33,14|연타|base=135,0 core=1 out=12 ol=12 a=m flat
+237@1,1,35,14|서포트|base=135,0 core=1 out=12 ol=12 a=m flat
+238@1,1,35,14|서포트|base=136,0 core=1 out=12 ol=12 a=m flat
+240@1,1,35,14|퀵모션|base=135,0 core=1 out=12 ol=12 a=m flat
+241@1,1,35,14|퀵모션|base=136,0 core=1 out=12 ol=12 a=m flat
+242@1,1,33,14|예리함|base=135,0 core=1 out=12 ol=12 a=m flat
+243@1,1,33,14|예리함|base=136,0 core=1 out=12 ol=12 a=m flat
+244@1,1,33,14|볼끝|base=135,0 core=1 out=12 ol=12 a=m flat
+245@1,1,33,14|볼끝|base=136,0 core=1 out=12 ol=12 a=m flat
+246@1,1,35,14|낮은공|base=135,0 core=1 out=12 ol=12 a=m flat
+201@1,1,34,14|상사병|base=139,0 core=1 out=12 ol=12 a=m flat
+145@1,1,46,14|밀어치기|base=135,0 core=1 out=12 ol=12 a=m flat f=g11c
+146@1,1,46,14|광각타법|base=135,0 core=1 out=12 ol=12 a=m flat
+147@1,1,46,14|끝내기|base=135,0 core=1 out=12 ol=12 a=m flat
+150@1,1,46,14|애버리지|base=135,0 core=1 out=12 ol=12 a=m flat
+151@1,1,46,14|파워히터|base=135,0 core=1 out=12 ol=12 a=m flat
+154@1,1,46,14|헤드퍼스트|base=135,0 core=1 out=12 ol=12 a=m flat
+155@1,1,46,14|몸싸움|base=135,0 core=1 out=12 ol=12 a=m flat
+162@2,1,47,14|위압감|base=135,-1 core=1 out=12 ol=12 a=m flat
+165@1,1,46,14|기복|base=137,0 core=1 out=12 ol=12 a=m flat
+166@1,1,46,14|만루사나이|base=135,0 core=1 out=12 ol=12 a=m flat
+167@1,1,46,14|대타사나이|base=135,0 core=1 out=12 ol=12 a=m flat
+168@1,1,46,14|삼진사나이|base=136,0 core=1 out=12 ol=12 a=m flat
+169@1,1,46,14|완투|base=136,0 core=1 out=12 ol=12 a=m flat
+172@1,1,46,14|안정감|base=135,0 core=1 out=12 ol=12 a=m flat
+174@1,1,46,14|뒷심|base=135,0 core=1 out=12 ol=12 a=m flat
+180@1,1,46,14|한방병|base=136,0 core=1 out=12 ol=12 a=m flat
+181@1,1,46,14|승운|base=135,0 core=1 out=12 ol=12 a=m flat
+182@1,1,46,14|패운|base=136,0 core=1 out=12 ol=12 a=m flat
+185@1,1,46,14|후반상승|base=135,0 core=1 out=12 ol=12 a=m flat
+187@1,1,46,14|조급|base=136,0 core=1 out=12 ol=12 a=m flat
+188@1,1,46,14|볼넷사나이|base=136,0 core=1 out=12 ol=12 a=m flat
+189@1,1,46,14|슬로스타터|base=136,0 core=1 out=12 ol=12 a=m flat
+195@1,1,46,14|부상 적음|base=135,0 core=1 out=12 ol=12 a=m flat
+196@1,1,46,14|부상 잦음|base=136,0 core=1 out=12 ol=12 a=m flat
+197@1,1,46,14|불면증|base=139,0 core=1 out=12 ol=12 a=m flat
+198@1,1,46,14|충치|base=139,0 core=1 out=12 ol=12 a=m flat
+199@1,1,46,14|꽃가루|base=139,0 core=1 out=12 ol=12 a=m flat
+200@1,1,46,14|땡땡이|base=139,0 core=1 out=12 ol=12 a=m flat
+202@1,1,46,14|약한마음|base=139,0 core=1 out=12 ol=12 a=m flat f=g11c
+203@1,1,46,14|낭비벽|base=139,0 core=1 out=12 ol=12 a=m flat
+204@1,1,46,14|감기|base=139,0 core=1 out=12 ol=12 a=m flat
+205@1,1,46,14|묵직한공|base=135,0 core=1 out=12 ol=12 a=m flat
+206@1,1,46,14|빼는공|base=135,0 core=1 out=12 ol=12 a=m flat
+207@1,1,46,14|손톱깨짐|base=139,0 core=1 out=12 ol=12 a=m flat f=g11c
+208@1,1,46,14|선구안|base=135,0 core=1 out=12 ol=12 a=m flat
+226@1,1,46,14|적시실책|base=136,0 core=1 out=12 ol=12 a=m flat
+229@1,1,46,14|강한맷집|base=135,0 core=1 out=12 ol=12 a=m flat
+230@1,1,46,14|약한맷집|base=136,0 core=1 out=12 ol=12 a=m flat
+231@1,1,46,14|수비장인|base=135,0 core=1 out=12 ol=12 a=m flat
+234@1,1,46,14|몰아치기|base=135,0 core=1 out=12 ol=12 a=m flat
+236@2,1,47,14|끈질김|base=135,-1 core=1 out=12 ol=12 a=m flat
+239@1,1,46,14|분위기메이커|base=135,0 core=1 out=12 ol=12 a=m flat
+247@1,1,46,14|포커페이스|base=135,0 core=1 out=12 ol=12 a=m flat
+#style t: bg=fill core=1 out=12 also=10+11 ol=12 a=m flat
+#style p: core=1 out=2 ol=2 flat bg=0
+#style m: bg=fill core=1 out=12 also=10+11 ol=12 a=m flat f=g11c
+76@2,1,46,14|파워물산|@m
+77@2,1,46,14|민들레|@t
+79@2,1,46,14|도스코이|@t
+80@2,1,46,14|파워풀대|@t
+81@2,1,46,14|열혈대|@t
+82@2,1,46,14|관료대|@t
+83@2,1,46,14|부처스대|@m
+84@2,1,46,14|아카쓰키|@t
+85@2,1,46,14|스루메대|@m
+86@2,1,46,14|극아구고|@m
+252@2,1,46,14|전쟁편|@t
+225@2,1,46,14|모글러스|@m
+87|좌|@p
+88|중|@p
+89|우|@p
+90|양|@p
+91|상|@p
+92|하|@p
+93|횡|@p
+94|우투우타|@p f=g11
+95|우투좌타|@p f=g11
+96|우투양타|@p f=g11
+97|좌투우타|@p f=g11
+98|좌투좌타|@p f=g11
+99|좌투양타|@p f=g11
+100|스탠더드|@p f=g9
+101|크라우칭|@p f=g9
+102|신주|@p f=g11
+103|시계추|@p f=g11
+104|외다리|@p f=g11
+105|오버스로|@p f=g9
+106|언더스로|@p f=g9
+107|사이드|@p f=g9
+108|스리쿼터|@p f=g9
+109|토네이도|@p f=g9
+110|마사카리|@p f=g9
+111|포|@p
+112|1|@p f=g11
+113|2|@p f=g11
+114|3|@p f=g11
+115|유|@p
+116|외|@p
+117|포|@p f=g9
+118|1|@p f=g9
+119|2|@p f=g9
+120|3|@p f=g9
+121|유|@p f=g9
+122|외|@p f=g9
+123|요코하마|@p f=g11
+124|주니치|@p f=g11
+125|요미우리|@p f=g11
+126|야쿠르트|@p f=g11
+127|히로시마|@p f=g11
+128|한신|@p f=g11
+129|세이부|@p f=g11
+130|닛폰햄|@p f=g11
+131|오릭스|@p f=g11
+132|다이에|@p f=g11
+133|긴테쓰|@p f=g11
+134|롯데|@p f=g11
+209|슬라이더|@p f=g7
+210|H슬라이더|@p f=g7 sp=-1
+211|커브|@p f=g7
+212|슬로커브|@p f=g7
+213|포크|@p f=g7
+215|V슬라이더|@p f=g7 sp=-1
+216|팜볼|@p f=g7
+217|너클|@p f=g7
+218|체인지업|@p f=g7
+219|싱커|@p f=g7
+220|스크루|@p f=g7
+221|슈트|@p f=g7
+222|드롭|@p f=g7
+232|S슬라이더|@p f=g7 sp=-1
+233|H싱커|@p f=g7
+223|투|@p
+224|투|@p f=g9
+248@1,2,36,14|탄도형|bg=66 core=65 out=66 also=67+69+70 ol=66 flat f=g9 a=m
+249@1,2,36,14|탄도형|bg=66 core=65 out=66 also=67+69+70 ol=66 flat f=g9 a=m
+250@1,2,36,14|탄도형|bg=66 core=65 out=66 also=67+69+70 ol=66 flat f=g9 a=m
+251@1,2,36,14|탄도형|bg=66 core=65 out=66 also=67+69+70 ol=66 flat f=g9 a=m

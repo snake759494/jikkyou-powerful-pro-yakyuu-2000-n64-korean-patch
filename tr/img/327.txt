@@ -1,0 +1,3 @@
+#pal=g
+5@2,4,30,21|적 팀|bg=85 core=81 out=83 also=86+92 ol=83 flat f=g11 a=m
+3@12,8,21,17|도|bg=49 core=53 also=50+51+52 ring=0 flat f=g9 a=m

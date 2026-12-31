@@ -1,0 +1,4 @@
+0|파|f=ne14 bg=0 core=1 ol=2
+12|구|f=ne14 bg=0 core=1 ol=2
+13|아|f=ne14 bg=0 core=1 ol=2
+14|수|f=ne14 bg=0 core=1 ol=2

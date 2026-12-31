@@ -1,0 +1,17 @@
+{
+ "version": "v1.0",
+ "date": "2026-12-31",
+ "game": "Jikkyou Powerful Pro Yakyuu 2000 (Japan) (Rev 1) / Nintendo 64",
+ "asset": "Jikkyou_Powerful_Pro_Yakyuu_2000_N64_KO_v1.0.xdelta",
+ "asset_size": 3061195,
+ "asset_sha256": "e7213b74ff03a6900d618d314a860ae8c735021ecd8081956336b54f85431dcd",
+ "xdelta_options": "xdelta3 -e -0 (no compression)",
+ "source_rom_size": 16777216,
+ "source_rom_crc32": "753706ef",
+ "source_rom_md5": "b653c963ed8d3a749676810f07cfe4e5",
+ "source_rom_sha1": "2b9425be9c6f76eb6594d414299c24e19cf12992",
+ "source_rom_sha256": "b09273e8271926f62ec051a9dbf17915d3674fba15dcda59f0dac5b5583a681f",
+ "result_rom_size": 33554432,
+ "result_rom_md5": "0ba566a6411d3f67b8f5408d31b61362",
+ "result_rom_sha256": "8555a14a11663260acedec369c86711ea13ead1a31b4dd1cf20983b299efc9c6"
+}

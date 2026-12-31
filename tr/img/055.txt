@@ -1,0 +1,26 @@
+#pal=g
+9@32,0,64,128|야/구/인/생/의|bg=0 core=17 also=18+19+20+21 ring=0 flat f=nb24 a=m
+9@0,48,30,128|끝|bg=0 core=17 also=18+19+20+21 ring=0 flat f=nb24 a=m
+11@70,28,136,86|해|bg=to13 core=4+6 also=2+3+5+7+8+9+10+11+12 ring=0 flat f=nh48 a=m
+11@146,28,210,86|고|bg=to13 core=4+6 also=2+3+5+7+8+9+10+11+12 ring=0 flat f=nh46 a=m
+12@72,30,136,90|도|bg=to13 core=4+6 also=2+3+5+7+8+9+10+11+12 ring=0 flat f=nh46 a=m
+12@148,32,206,90|산|bg=to13 core=4+6 also=2+3+5+7+8+9+10+11+12 ring=0 flat f=nh46 a=m
+48@2,16,166,38|야구 드래프트 회의|bg=39 core=33 also=34+35+36+37+38+39+40+41+42+43+44+45+46+47 ring=0 flat f=nh20 a=m
+48@174,12,266,40|파워스포|bg=pat5 core=21 out=17 also=18+19+20+22+23+24 ol=17,19 flat f=nh24 a=m
+48@246,70,278,150|차/지/명|bg=pat5 core=21 out=17 also=18+19+20+23 ol=17,19 flat f=nh24 a=m
+48@73,60,87,167|차/지/명/장/래/기/대|bg=19 core=17 also=18 ring=0 flat f=g11 a=m
+48@254,162,276,224|즉/전/력|bg=21 core=17 also=18+20+22+24 ring=0 flat f=nh20 a=m
+48@98,189,206,203|"개막 선발로!"|bg=14 core=5 also=7+8+9+10 ring=0 flat f=nh14 a=m
+48@45,188,53,198|차|bg=72 core=76 also=67+68 ring=0 flat f=g7 a=m
+13|요코/하마|bg=0 core=9+10 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+14|주니/치|bg=0 core=9 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+15|요미/우리|bg=0 core=8+6+7 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+16|야쿠/르트|bg=0 core=14+15 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+17|히로/시마|bg=0 core=8+11 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+18|한/신|bg=0 core=6+5 out=3 also=1+2 ol=3,3,1 flat f=nh24 a=m
+19|세이/부|bg=0 core=9+10 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+20|닛폰/햄|bg=0 core=8+11 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+21|오릭/스|bg=0 core=6+5 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+22|다이/에|bg=0 core=6+5 out=3 also=1+2 ol=3,3,1 flat f=nh13 a=m
+23|긴/테/쓰|bg=0 core=8+11 out=3 also=1+2 ol=3,3,1 flat f=nh24 a=m
+24|롯/데|bg=0 core=12+13 out=3 also=1+2 ol=3,3,1 flat f=nh24 a=m

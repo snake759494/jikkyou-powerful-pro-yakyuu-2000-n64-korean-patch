@@ -1,0 +1,17 @@
+#pal=g
+129@0,0,136,18|다른 팀도 어레인지|bg=0 core=145 out=146 also=147+148 ol=146 sh=2,1,148;1,2,148;2,2,148 flat f=g11
+129@0,18,136,34|팀으로 바꿀 수 있습니다|bg=0 core=145 out=146 also=147+148 ol=146 sh=2,1,148;1,2,148;2,2,148 flat f=g11
+198@0,0,46,16|요미우리|bg=0 core=225 out=226 ol=226 flat f=g9 a=m
+199@0,0,46,16|주니치|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+200@0,0,46,16|히로시마|bg=0 core=225 out=226 ol=226 flat f=g9 a=m
+201@0,0,46,16|야쿠르트|bg=0 core=225 out=226 ol=226 flat f=g9 a=m
+202@0,0,46,16|요코하마|bg=0 core=225 out=226 ol=226 flat f=g9 a=m
+203@0,0,46,16|한신|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+204@0,0,46,16|오릭스|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+205@0,0,46,16|닛폰햄|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+206@0,0,46,16|세이부|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+207@0,0,46,16|긴테쓰|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+208@0,0,46,16|롯데|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+209@0,0,46,16|다이에|bg=0 core=225 out=226 ol=226 flat f=g11 a=m
+76@30,2,44,3||on bg=34 add
+35@20,2,40,3||on bg=34 add

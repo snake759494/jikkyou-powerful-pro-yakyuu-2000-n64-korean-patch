@@ -1,0 +1,4 @@
+#pal=g
+213@9,19,46,30|S슬라이더|bg=0 core=148 out=156 also=154 ol=156 flat f=g7 a=m
+214@0,19,38,30|S슬라이더|bg=0 core=148 out=156 also=154 ol=156 flat f=g7 a=m
+215@0,19,40,30|H싱커|bg=0 core=148 out=156 also=154 ol=156 flat f=g9 a=m

@@ -1,0 +1,4 @@
+#pal=g
+208@6,1,92,15|홈런 최장 비거리|bg=fill core=209 out=210 also=214+215+222 ol=210 flat f=g11 a=m
+158@6,2,82,3||on bg=5 add
+159@5,2,68,3||on bg=5 add

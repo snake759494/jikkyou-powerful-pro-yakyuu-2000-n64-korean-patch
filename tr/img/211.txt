@@ -1,0 +1,3 @@
+#pal=g
+0@80,24,206,44|다이아몬드 헤드|bg=1 core=2 also=3+4+5 ring=0 flat f=nh15 a=m
+1@46,30,240,60|실황 파워풀 프로야구|bg=1 core=14 also=12+13 ring=0 flat f=nh21 a=m

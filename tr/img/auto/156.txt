@@ -1,0 +1,249 @@
+0@1,3,14,14|실|f=g9 core=33 out=34 ol=34 bg=0
+1@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=0 dx=-1
+2@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=0
+3@1,3,14,14|사|f=g9 core=33 out=34 ol=34 bg=0
+4@1,3,14,14|헛|f=g9 core=33 out=34 ol=34 bg=0
+5@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=0
+6@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=0
+7@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=0
+8@1,3,14,14|볼|f=g9 core=33 out=34 ol=34 bg=0
+9@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=0
+10@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=0
+11@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=0 dx=-1
+12@1,3,14,14|주|f=g9 core=33 out=34 ol=34 bg=0
+13@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=0
+14@1,3,14,14|고|f=g9 core=33 out=34 ol=34 bg=0
+15@1,3,14,14|진|f=g9 core=33 out=34 ol=34 bg=0
+16@1,3,14,14|희|f=g9 core=33 out=34 ol=34 bg=0
+19@1,3,14,14|직|f=g9 core=33 out=34 ol=34 bg=0
+20@1,3,14,14|구|f=g9 core=33 out=34 ol=34 bg=0
+21@1,3,14,14|안|f=g9 core=33 out=34 ol=34 bg=0
+22@1,3,14,14|홈|f=g9 core=33 out=34 ol=34 bg=0
+23@1,3,14,14|스|f=g9 core=33 out=34 ol=34 bg=0
+24@1,3,14,14|낫|f=g9 core=33 out=34 ol=34 bg=0
+25@1,3,14,14|병|f=g9 core=33 out=34 ol=34 bg=0
+26@1,3,14,14|땅|f=g9 core=33 out=34 ol=34 bg=0
+27@1,3,14,14|비|f=g9 core=33 out=34 ol=34 bg=0
+28@1,3,14,14|야|f=g9 core=33 out=34 ol=34 bg=0
+29@1,3,14,14|파|f=g9 core=33 out=34 ol=34 bg=0
+30@1,3,14,14|희|f=g9 core=33 out=34 ol=34 bg=0
+31@0,3,32,14|파울|f=g9 core=33 out=34 ol=34 bg=0
+40@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+40@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+41@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+41@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+42@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+42@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+43@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+43@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+44@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+44@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+45@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+45@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+46@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+46@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+47@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+47@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+48@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+48@13,3,26,14|안|f=g9 core=33 out=34 ol=34 bg=row
+49@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+50@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+51@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+52@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+53@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+54@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+55@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+55@13,3,26,14|홈|f=g9 core=33 out=34 ol=34 bg=row
+56@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+56@13,3,26,14|홈|f=g9 core=33 out=34 ol=34 bg=row
+57@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+57@13,3,26,14|홈|f=g9 core=33 out=34 ol=34 bg=row
+58@1,3,14,14|주|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+58@13,3,26,14|홈|f=g9 core=33 out=34 ol=34 bg=row
+59@1,3,26,14|볼넷|f=g9 core=33 out=34 ol=34 bg=row
+60@1,3,14,14|사|f=g9 core=33 out=34 ol=34 bg=row
+60@13,3,26,14|구|f=g9 core=33 out=34 ol=34 bg=row
+62@1,3,26,14|고의|f=g9 core=33 out=34 ol=34 bg=row
+63@1,3,14,14|희|f=g9 core=33 out=34 ol=34 bg=row
+63@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+64@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+64@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+65@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+65@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+66@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+66@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+67@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+67@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+68@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+68@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+69@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+69@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+70@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+70@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+71@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+71@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+72@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+72@13,3,26,14|야|f=g9 core=33 out=34 ol=34 bg=row
+73@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+73@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+74@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+74@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+75@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+75@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+76@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+76@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+77@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+77@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+78@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+78@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+79@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+79@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+80@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+80@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+81@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+81@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+82@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+82@13,3,26,14|스|f=g9 core=33 out=34 ol=34 bg=row
+83@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+83@13,3,26,14|스|f=g9 core=33 out=34 ol=34 bg=row
+84@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+84@13,3,26,14|스|f=g9 core=33 out=34 ol=34 bg=row
+85@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+85@13,3,26,14|스|f=g9 core=33 out=34 ol=34 bg=row
+86@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+86@13,3,26,14|스|f=g9 core=33 out=34 ol=34 bg=row
+87@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+87@13,3,26,14|스|f=g9 core=33 out=34 ol=34 bg=row
+88@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+88@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+89@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+89@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+90@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+90@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+91@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+91@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+92@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+92@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+93@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+93@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+94@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+94@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+95@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+95@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+96@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+96@13,3,26,14|땅|f=g9 core=33 out=34 ol=34 bg=row
+97@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+97@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+98@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+98@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+99@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+99@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+100@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+100@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+101@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+101@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+102@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+102@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+103@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+103@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+104@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+104@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+105@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+105@13,3,26,14|병|f=g9 core=33 out=34 ol=34 bg=row
+106@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+106@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+107@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+107@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+108@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+108@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+109@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+109@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+110@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+110@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+111@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+111@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+112@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+112@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+113@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+113@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+114@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+114@13,3,26,14|비|f=g9 core=33 out=34 ol=34 bg=row
+115@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+115@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+116@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+116@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+117@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+117@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+118@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+118@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+119@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+119@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+120@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+120@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+121@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+121@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+122@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+122@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+123@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+123@13,3,26,14|파|f=g9 core=33 out=34 ol=34 bg=row
+124@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+124@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+125@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+125@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+126@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+126@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+127@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+127@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+128@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+128@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+129@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+129@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+130@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+130@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+131@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+131@13,3,26,14|직|f=g9 core=33 out=34 ol=34 bg=row
+132@1,3,14,14|삼|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+132@13,3,26,14|진|f=g9 core=33 out=34 ol=34 bg=row
+133@1,3,14,14|헛|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+133@13,3,26,14|삼|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+134@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+134@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+135@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+135@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+136@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+136@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+137@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+137@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+138@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+138@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+139@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+139@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+140@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+140@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+141@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+141@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+142@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+142@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+143@1,3,14,14|희|f=g9 core=33 out=34 ol=34 bg=row
+143@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+144@1,3,14,14|투|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+144@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+145@1,3,14,14|포|f=g9 core=33 out=34 ol=34 bg=row
+145@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+146@1,3,14,14|1|f=g9 core=33 out=34 ol=34 bg=row
+146@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+147@1,3,14,14|2|f=g9 core=33 out=34 ol=34 bg=row
+147@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+148@1,3,14,14|3|f=g9 core=33 out=34 ol=34 bg=row
+148@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+149@1,3,14,14|유|f=g9 core=33 out=34 ol=34 bg=row
+149@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+150@1,3,14,14|좌|f=g9 core=33 out=34 ol=34 bg=row dx=-1
+150@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+151@1,3,14,14|중|f=g9 core=33 out=34 ol=34 bg=row
+151@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+152@1,3,14,14|우|f=g9 core=33 out=34 ol=34 bg=row
+152@13,3,26,14|희|f=g9 core=33 out=34 ol=34 bg=row
+153@1,3,14,14|희|f=g9 core=33 out=34 ol=34 bg=row
+153@13,3,26,14|실|f=g9 core=33 out=34 ol=34 bg=row
+154@1,3,26,14|파울|f=g9 core=33 out=34 ol=34 bg=row

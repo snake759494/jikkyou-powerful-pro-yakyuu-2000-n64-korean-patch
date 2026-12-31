@@ -1,0 +1,21 @@
+#pal=g
+20@8,4,120,21|야수 능력표|bg=234 core=235+236+237+238+239 out=226 also=227 ol=226 f=nh16 a=m dy=-1
+20@20,21,116,32|A버튼: 투수 능력|bg=234 core=225 out=226 also=227 ol=226 flat f=g7 a=m
+21@8,4,120,28|투수 능력표|bg=250 core=251+252+253+254+255 out=242 also=243 ol=242 f=nh18 a=m
+60|베테랑|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+61|보통|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+62|신예|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+63|외국인|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+64|신인|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+65|신외국인|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+66|우투우타|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+67|좌투우타|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+68|우투좌타|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+69|좌투좌타|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+70|우투양타|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+71|좌투양타|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+72|타|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+73|투|bg=0 core=33 out=44 ol=44 flat f=g11 a=m
+87|S슬라이더|bg=0 core=17 out=18 ol=18 flat f=g9 a=m
+88|H싱커|bg=0 core=17 out=18 ol=18 flat f=g9 a=m
+89|드롭|bg=0 core=17 out=18 ol=18 flat f=g9 a=m

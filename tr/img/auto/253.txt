@@ -1,0 +1,18 @@
+0|수석 코치|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+1|투수 코치|f=se20 core=15+4+3 out=1 ol=1 flat a=m
+2|불펜 코치|f=se20 core=15+4+3 out=1 ol=1 flat a=m
+3|불펜 코치 보좌|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+4|타격 코치|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+5|타격 코치 보좌|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+6|트레이닝 코치|f=se20 core=15+4+3 out=1 ol=1 flat a=m
+7|치프, 타격 코치|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+8|배터리 코치|f=se20 core=15+4+3 out=1 ol=1 flat a=m
+9|수비주루 코치|f=se20 core=15+4+3 out=1 ol=1 flat a=m
+10|투수 코치 보좌|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+11|종합 코치|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+12|배터리 코치 보좌|f=se18 core=15+4+3 out=1 ol=1 flat a=m
+13|수석 겸 타격 코치|f=se16 core=15+4+3 out=1 ol=1 flat a=m
+14|외야 수비주루 코치|f=se16 core=15+4+3 out=1 ol=1 flat a=l
+15|내야 수비주루 코치|f=se16 core=15+4+3 out=1 ol=1 flat a=m
+16|컨디션 코치|f=se20 core=15+4+3 out=1 ol=1 flat a=m
+17|조감독 겸 타격 코치|f=se16 core=15+4+3 out=1 ol=1 flat a=m
