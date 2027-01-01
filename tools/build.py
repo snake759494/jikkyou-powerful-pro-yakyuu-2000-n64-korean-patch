@@ -301,6 +301,11 @@ def main(out='out/ko.z64'):
     hk.update({c:k for c,k in H.items() if k<0x830}); hk.update({chr(65+i):0x8a1+i for i in range(26)}); hk.update({chr(48+i):0x8bb+i for i in range(10)})
     BD=['아이우에오카키쿠케코사시스세소타치츠테토나니누네노','하히후헤호마미무메모야유요와을라리루레로응으한김박','가기구게고자지즈제조다디두데도바비부베보파피푸페포',
         '거너더러머버서어저허그느드르므브트프흐 최정강신윤','장임송양                     ','abcdefghijklmnopqrstuvwxy','z                        ','ABCDEFGHIJKLMNOPQRSTUVWXY','Z    0123456789']
+    # 리그 참가자 이름칸 글꼴(파일 152, 8x8: 1=글자 2=바탕, 16x16 칸의 위 절반에 두 글자)
+    f=R.f(152)
+    for c in sorted({c for c in ''.join(BD) if isk(c) or c.islower()}):
+        i=hk[c]-0x801; o=(i//2)*128; g=text_mask(c,F7,8,8,h=12,x0=0,y0=0); u=max(0,np.where(g.any(1))[0][-1]-7); assert not g[:u].any(),c; g=g[u:u+8]
+        a=np.frombuffer(bytes(f[o:o+64]),np.uint8); a=np.stack([a>>4,a&15],1).reshape(8,16).copy(); a[:,(i&1)*8:(i&1)*8+8]=np.where(g,1,2); f[o:o+64]=pack4(a)
     b=R.f(14); B14=bytes(FS[14]); T8=0x4af68-0x110; assert B14[T8-4:T8+5]==bytes([0xfe,0,0,0,1,2,3,4,5])
     for r,l in enumerate(BD):
         l=l.ljust(25)[:25]; c=[hk[x] if x!=' ' else 0x800 for x in l]

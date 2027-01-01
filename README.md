@@ -12,8 +12,8 @@
 ## 적용 방법
 1. 아래 해시와 일치하는 **원본 `Jikkyou Powerful Pro Yakyuu 2000 (Japan) (Rev 1).z64`**를 준비합니다. 바이트 순서가 z64(빅엔디언)인 16MB 파일이고, 파일명이 달라도 내용이 같으면 됩니다. v64·n64 형식이거나 Rev 1가 아닌 롬에는 적용되지 않습니다.
    - PowerShell: `Get-FileHash -Algorithm MD5 -LiteralPath ".\Jikkyou Powerful Pro Yakyuu 2000 (Japan) (Rev 1).z64"`
-2. xdeltaUI 같은 도구로 원본에 `Jikkyou_Powerful_Pro_Yakyuu_2000_N64_KO_v1.0.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
-   - 명령줄: `xdelta3 -d -s "Jikkyou Powerful Pro Yakyuu 2000 (Japan) (Rev 1).z64" Jikkyou_Powerful_Pro_Yakyuu_2000_N64_KO_v1.0.xdelta "Jikkyou Powerful Pro Yakyuu 2000 (Korean).z64"`
+2. xdeltaUI 같은 도구로 원본에 `Jikkyou_Powerful_Pro_Yakyuu_2000_N64_KO_v1.0.1.xdelta`를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
+   - 명령줄: `xdelta3 -d -s "Jikkyou Powerful Pro Yakyuu 2000 (Japan) (Rev 1).z64" Jikkyou_Powerful_Pro_Yakyuu_2000_N64_KO_v1.0.1.xdelta "Jikkyou Powerful Pro Yakyuu 2000 (Korean).z64"`
 3. 만들어진 ROM을 닌텐도 64 에뮬레이터에서 실행합니다.
 
 | 항목 | 값 |
@@ -23,11 +23,11 @@
 | 원본 ROM MD5 | `b653c963ed8d3a749676810f07cfe4e5` |
 | 원본 ROM SHA-1 | `2b9425be9c6f76eb6594d414299c24e19cf12992` |
 | 원본 ROM SHA-256 | `b09273e8271926f62ec051a9dbf17915d3674fba15dcda59f0dac5b5583a681f` |
-| xdelta 크기 | 3,061,195 바이트 |
-| xdelta SHA-256 | `e7213b74ff03a6900d618d314a860ae8c735021ecd8081956336b54f85431dcd` |
+| xdelta 크기 | 3,062,923 바이트 |
+| xdelta SHA-256 | `fb9c808cb10523c4e48117e954480c564624e4d1ae7991278935d4f69264f30a` |
 | 결과 ROM 크기 | 33,554,432 바이트 |
-| 결과 ROM MD5 | `0ba566a6411d3f67b8f5408d31b61362` |
-| 결과 ROM SHA-256 | `8555a14a11663260acedec369c86711ea13ead1a31b4dd1cf20983b299efc9c6` |
+| 결과 ROM MD5 | `60ac8685d913bbfb483458700a69a087` |
+| 결과 ROM SHA-256 | `76f50860067e91719631998d8cc0f7634fec7495f9d899ce51c167ed1245915f` |
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)**은 쓰지 말고 한글판에서 새로 시작하세요.

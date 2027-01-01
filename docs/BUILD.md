@@ -15,7 +15,7 @@
 `work/`에서 차례로 실행합니다.
 1. `python tools/extract.py` — 원본 파일 760개 풀기 → `data/f.pkl`
 2. `python tools/build.py out/ko.z64` → MD5가 README의 결과 ROM과 같아야 합니다.
-3. 차분 파일: `xdelta3 -e -0 -f -s 원본.z64 out/ko.z64 Jikkyou_Powerful_Pro_Yakyuu_2000_N64_KO_v1.0.xdelta`
+3. 차분 파일: `xdelta3 -e -0 -f -s 원본.z64 out/ko.z64 Jikkyou_Powerful_Pro_Yakyuu_2000_N64_KO_v1.0.1.xdelta`
 
 글꼴 판이나 Pillow 판이 다르면 글자 모양이 조금 달라져 MD5가 다를 수 있습니다.
 
